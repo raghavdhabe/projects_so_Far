@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RAG Chat</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <div class="header">
+        Research Paper AI Assistant
+    </div>
+
+    <div id="chat-box"></div>
+
+    <div class="input-area">
+
+        <input id="user-input" placeholder="Message..." />
+
+        <label class="upload-btn">
+            📎
+            <input type="file" id="file-input" hidden />
+        </label>
+
+        <button onclick="sendMessage()">➤</button>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
